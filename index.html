@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio-Camila Leal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu de navegação fixo -->
+<header>
+    <nav class="menu">
+      <h1 class="logo">MeuPortfólio 🌐</h1>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+</header>
+
+  <!-- Conteúdo da página -->
+<main>
+<section id="sobre">
+    <div class="card-sobre">
+        <section class="perfil">
+            <img src="assets/Foto.jpg" alt="Foto de Camila Leal">
+        </section>
+
+        <article>
+            <h1>Camila Leal</h1>
+            <p>Estudante técnica em Desenvolvimento de Sistemas com paixão por tecnologia, psicologia e interfaces humanas.</p>
+
+            <div class="tags">
+                <span>Desenvolvimento Web</span>
+                <span>Pesquisas</span>
+                <span>Psicologia</span>
+            </div>
+        </article>
+    </div>
+</section>
+
+</section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <p>Aqui está meus projetos fictícios:</p>
+        <div class="cards-container" >      
+            <div class="card1">
+                <img src="assets/mindConnect.jpg" alt="Imagem do Projeto">
+                <div class="card-content1">
+                    <h3>PsyAI 🧠</h3>
+                    <p>Plataforma que utiliza IA para monitorar e apoiar a saúde mental, oferecendo insights e exercícios personalizados.</p>
+                 <button>Saiba mais</button>
+                </div>
+            </div>
+
+            <div class="card2">
+             <img src="assets/lingualink.jpg" alt="Imagem do Projeto">
+                <div class="card-content2">
+                    <h3>LinguaLink 🌎</h3>
+                    <p>Aplicativo interativo que ensina idiomas de forma personalizada com ajuda de inteligência artificial.</p>
+                    <button>Saiba mais</button>
+                </div>
+            </div>
+
+            <div class="card3">
+             <img src="assets/RestServic.webp" alt="Imagem do Projeto">
+                <div class="card-content3">
+                    <h3>RestServc 📊</h3>
+                    <p>ERP inteligente para restaurantes, ajudando na gestão de estoque, pedidos e controle financeiro de forma prática.</p>
+                    <button>Saiba mais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="contato">
+    <h2>Entre em Contato 💌</h2>
+    <form id="formContato">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+        <input type="email" id="email" placeholder="Seu e-mail" required>
+        <textarea id="mensagem" rows="4" placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+        <p class="mensagem" id="mensagemStatus"></p>
+    </form>
+</section>
+
+<script>
+    const form = document.getElementById('formContato');
+    const msgStatus = document.getElementById('mensagemStatus');
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault(); // Impede o envio padrão
+
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const mensagem = document.getElementById('mensagem').value.trim();
+
+      if (nome === "" || email === "" || mensagem === "") {
+        msgStatus.textContent = "⚠️ Por favor, preencha todos os campos!";
+        msgStatus.className = "mensagem erro";
+      } else {
+        msgStatus.textContent = "✅ Mensagem enviada com sucesso!";
+        msgStatus.className = "mensagem sucesso";
+        form.reset(); // limpa o formulário
+      }
+    });
+</script>
+
+    </section>
+  </main>
+
+</body>
+</html>

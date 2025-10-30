@@ -1,0 +1,342 @@
+/* ===== Reset básico ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+  
+html {
+    scroll-behavior: smooth;
+}
+  
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #9c74e2, #a055de);
+    color: #fff;
+    margin: 0;
+}
+  
+  /* ===== MENU FIXO ===== */
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px; 
+    background-color: #5d1a7e; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+  
+.logo {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+  
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+  
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+  
+.menu a:hover {
+    color: #ecef50;
+}
+  
+  /* ===== COMPENSAÇÃO DO MENU FIXO ===== */
+main {
+    padding-top: 90px; /* evita que o conteúdo fique escondido atrás do menu */
+}
+  
+  /* ===== SEÇÕES ===== */
+section {
+    padding: 100px 20px;
+    min-height: 100vh;
+    text-align: center;
+}
+  
+section:nth-child(even) {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== SEÇÃO SOBRE ===== */
+#sobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    z-index: 1; /* Certificando que o card está visível em relação ao fundo */
+}
+
+.card-sobre {
+    background: #ffffff26;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(176, 70, 91, 0.15);
+    max-width: 400px;
+    width: 200%;
+    padding: 24px; 
+    text-align: center;
+    margin: 0 auto;
+    min-height: 100px;
+    max-height: 500px;
+    position: relative;
+    z-index: 2; 
+    overflow: hidden;
+}
+
+/* Adicionando rolagem para caso o conteúdo ultrapasse o limite de altura do card */
+.card-sobre .content {
+    max-height: 600px; 
+    overflow-y: auto; 
+}
+
+/* Perfil dentro do card */
+.perfil img {
+    margin-top: -80px;
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%;
+    border: 4px solid #5d1a7e;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(176, 70, 91, 0.25);
+    z-index: 2;
+}
+
+/* Título e descrição */
+h1 {
+    color: var(--cor-acento);
+    margin-top: -400px;
+    margin-bottom: 8px;
+    font-size: 1.8rem; 
+    z-index: 2;
+}
+
+p {
+    color: var(--cor-suave);
+    line-height: 1.6;
+    font-size: 1rem;
+    margin-bottom: 16px;
+    z-index: 2; 
+}
+
+/* Estilo das tags */
+.tags {
+    margin: 16px 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    z-index: 2; 
+}
+
+.tags span {
+    background: #5d1a7e;
+    border-radius: 999px;
+    padding: 6px 12px;
+    color: var(--cor-acento);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+  /* ===== CARD DE PROJETO ===== */
+.card1, .card2, .card3 {
+    background: #ffffff26;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    width: 320px;
+    margin: 40px auto;
+    overflow: hidden;
+    transition: transform 0.3s;
+    text-align: center; /* Centraliza o conteúdo dentro dos cards */
+}
+
+.card1:hover, .card2:hover, .card3:hover {
+    transform: translateY(-5px);
+}
+
+.card1 img, .card2 img, .card3 img {
+    display: block;
+    margin: 10px auto 10px auto;
+    width: 40%;
+    height: 40%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #a055de;
+}
+
+.card-content1, .card-content2, .card-content3 {
+    padding: 20px;
+}
+
+.card-content1 h3, .card-content2 h3, .card-content3 h3 {
+    color: #ecef50;
+    margin-top: 0;
+}
+
+.card-content1 p, .card-content2 p, .card-content3 p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.card-content1 button, .card-content2 button, .card-content3 button {
+    margin-top: 10px;
+    background: #d1d43c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-content1 button:hover, .card-content2 button:hover, .card-content3 button:hover {
+    background: #ecef50;
+}
+
+/* Contêiner de Cards de Projeto */
+.cards-container {
+    display: flex;
+    justify-content: space-around;  
+    gap: 20px; 
+    flex-wrap: wrap;
+    margin-top: 20px;
+    justify-content: center; 
+}
+
+/* ===== SEÇÃO DE CONTATO ===== */
+#contato {
+    padding: 50px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(176, 70, 91, 0.15);
+    margin-top: 50px;
+}
+
+#contato h2 {
+    color: var(--cor-acento);
+    margin-top: 50px;
+    font-size: 2rem;
+}
+
+form {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 40px;
+    text-align: left;
+}
+
+input, textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #ffffff26;
+    color: white;
+    font-size: 1rem;
+    width: 100%;
+}
+
+textarea {
+    resize: none;
+}
+
+button {
+    padding: 10px 20px;
+    background: #d1d43c;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ecef50;
+}
+
+/* ===== MENSAGENS DE STATUS (CARD) ===== */
+.mensagem {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    font-size: 1rem;
+    display: inline-block;
+    max-width: 100%;
+    width: 100%;
+    text-align: center;
+}
+
+.mensagem.sucesso {
+    background-color: #4CAF50; /* Cor verde para sucesso */
+    color: white;
+}
+
+.mensagem.erro {
+    background-color: #FF6347; /* Cor vermelha para erro */
+    color: white;
+}
+
+
+/* Responsividade: Celulares */
+@media (max-width: 600px) {
+    .cards-container {
+        flex-direction: column; /* Empilha os cards verticalmente em telas pequenas */
+        align-items: center; /* Centraliza os cards */
+    }
+
+    .card1, .card2, .card3 {
+        width: 90%; /* Ajusta a largura dos cards para 90% da tela */
+    }
+}
+
+/* Responsividade: Tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .card1, .card2, .card3 {
+        width: 45%; /* Dois cards por linha em tablets */
+    }
+}
+
+/* Responsividade: Desktop */
+@media (min-width: 1025px) {
+    .card1, .card2, .card3 {
+        width: 30%; /* Três cards por linha em desktops */
+    }
+}
+
+@media (max-width: 768px) {
+    .card-sobre {
+        padding: 24px;
+    }
+
+    .perfil img {
+        width: 150px;
+        height: 150px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+}
